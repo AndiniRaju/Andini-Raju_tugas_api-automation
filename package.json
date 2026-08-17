@@ -1,0 +1,16 @@
+{
+  "name": "tugas-digi",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "mocha tests --reporter mochawesome"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "mocha": "^11.8.0",
+    "mochawesome": "^8.0.1"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2"
+  }
+}
